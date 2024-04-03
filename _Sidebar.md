@@ -6,4 +6,5 @@
 
 ---
 
-##### 1. [Getting Started](https://github.com/clxrityy/hbd/wiki/Getting-Started) (configuration)
+- #### [Home](https://github.com/clxrityy/hbd/wiki)
+- #### [Getting Started](https://github.com/clxrityy/hbd/wiki/Getting-Started) (configuration)
