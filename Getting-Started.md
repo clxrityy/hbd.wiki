@@ -1,11 +1,3 @@
-Welcome to **hbd**
-
-### 🔗 [invite](https://discord.com/oauth2/authorize?client_id=1209023823114936341&permissions=2415921152&scope=bot)
-
-![hbd avatar](https://cdn.discordapp.com/avatars/1211045842362966077/a_2649d66068d89f380a82b5c85b21c3c4.gif)
-
-A discord bot for user's birthdays, horoscopes, and wishing user's a happy birthday.
-
 # Getting Started
 
 ### Configure to your guild [ `/config` ]
