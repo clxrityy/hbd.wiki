@@ -9,6 +9,8 @@
 1. `birthday_role` — The role user's get on their birthday (the role must be below the bot)
 2. `admin_role` — The role that can access admin commands
 
+---
+
 ### Channel settings (RECOMMENDED)
 
 - `/config channels`
@@ -19,17 +21,23 @@ This command has two options:
 
 > To reset either the channel or role settings, you can run `/config channels reset commands` for example.
 
+---
+
 ### Message settings (OPTIONAL)
 
 - `/config messages`
 
 1. `announcement` — The announcement message that appears on a user's birthday (use `{{user}}` to indicate the target user)
 
+---
+
 ### General settings (OPTIONAL)
 
 - `/config general`
 
 1. `changeable` — **boolean** — If true, all users can edit their birthday at any time. If false, only admins can. (Set to **false** by default)
+
+---
 
 ## View settings
 
