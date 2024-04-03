@@ -1,6 +1,7 @@
 # Welcome to the **hbd** wiki!
 
 ### A discord bot for user's birthdays, horoscopes, and wishing user's a happy birthday.
+> ### Customizable & configurable for your specific guild's needs
 
 - Set and/or view birthdays
   - `/birthday set {birthday}`
