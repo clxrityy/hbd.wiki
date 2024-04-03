@@ -1,4 +1,4 @@
-Welcome to the **hbd** wiki!
+# Welcome to the **hbd** wiki!
 
 A discord bot for user's birthdays, horoscopes, and wishing user's a happy birthday.
 
