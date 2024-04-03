@@ -1,4 +1,4 @@
-# Getting Started
+# Config
 
 ### Configure to your guild [ `/config` ]
 
