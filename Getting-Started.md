@@ -17,5 +17,5 @@ This command has two options:
 1. `birthday_role` — The role user's get on their birthday (the role must be below the bot)
 2. `admin_role` — The role that can access admin commands
 
-> To reset either the channel or role settings, you can run `/config channels reset announcement` for example.
+> To reset either the channel or role settings, you can run `/config channels reset commands` for example.
 
