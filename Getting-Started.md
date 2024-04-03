@@ -30,3 +30,11 @@ This command has two options:
 - `/config general`
 
 1. `changeable` — **boolean** — If true, all users can edit their birthday at any time. If false, only admins can. (Set to **false** by default)
+
+## View settings
+
+- `/config view`
+
+View your settings at any time:
+
+<img src="https://i.gyazo.com/f645d4cca9380819b4bc74ba00dae03a.png" alt="/config view (example)" style="height:150px" />
