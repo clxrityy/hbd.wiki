@@ -3,3 +3,7 @@
 #### 🔗 [INVITE](https://discord.com/oauth2/authorize?client_id=1209023823114936341&permissions=2415921152&scope=bot)
 
 #### 🌐 [SUPPORT SERVER](https://discord.gg/n65AVpTFNf)
+
+---
+
+##### 1. [Getting Started](https://github.com/clxrityy/hbd/wiki/Getting-Started) (configuration)
