@@ -17,7 +17,7 @@
 
 This command has two options:
 1. `announcement_channel` — The channel that birthdays will be announced in (by default, will be your default guild channel)
-2. `command_channel` — The channel where user's can execute commands (by default, enabled in every channel)
+2. `command_channel` — The channel(s) where user's can execute commands (by default, enabled in every channel). You can set more than one channel.
 
 > To reset either the channel or role settings, you can run `/config channels reset commands` for example.
 
