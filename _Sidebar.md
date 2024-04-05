@@ -8,3 +8,4 @@
 
 - #### [Home](https://github.com/clxrityy/hbd/wiki)
 - #### [Getting Started](https://github.com/clxrityy/hbd/wiki/Getting-Started) (configuration)
+- #### [Terms of Service](https://github.com/clxrityy/hbd/wiki/Terms-of-Service)
